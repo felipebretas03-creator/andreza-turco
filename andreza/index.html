@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Andreza Turco | Psicóloga & Psicanalista</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: #f6f7fb;
+  color: #000000;
+}
+
+/* HERO */
+/* HERO */
+.hero {
+  height: 340px;
+  background: url('hero.jpg.png') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 30px;
+  overflow: hidden;
+}
+
+/* FADE SUAVE NA BASE */
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.2) 100%
+  );
+}
+
+/* CONTAINER DO TEXTO */
+.hero-overlay {
+  position: relative;
+  text-align: center;
+  padding: 16px 22px;
+  border-radius: 20px;
+
+  /* vidro mais forte */
+  background: rgba(255, 255, 255, 0.144);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.5);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.hero-overlay h1 {
+  font-size: 24px; /* antes era menor */
+  font-weight: 800;
+  color: #111; /* quase preto */
+  margin-bottom: 6px;
+}
+
+.hero-overlay p {
+  font-size: 20px;
+  color: #000000; /* mais escuro */
+}
+
+.hero-overlay h1,
+.hero-overlay p {
+  text-shadow: 0 1px 1px rgba(255,255,255,0.4);
+}
+
+
+/* FOTO */
+.avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  border: 3px solid rgba(255,255,255,0.8);
+}
+
+/* NOME */
+.hero-overlay h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+/* SUBTEXTO */
+.hero-overlay p {
+  font-size: 13px;
+  color: #555;
+}
+
+/* SOMBRA LEVE (PROFUNDO) */
+.hero-overlay {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* CONTAINER */
+.container {
+  padding: 20px;
+}
+
+/* BOTÕES */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-primary {
+  background: linear-gradient(135deg, #6c8cff, #4b6cff);
+  color: white;
+  box-shadow: 0 10px 25px rgba(76,108,255,0.3);
+  position: relative;
+  z-index: 10;
+  margin-top: -30px;
+}
+
+/* BOTÕES SECUNDÁRIOS */
+.btn-secondary {
+  background: white;
+  border: 1px solid #ddd;
+  color: #333;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* SOCIAL */
+.social {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social a {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  text-decoration: none;
+  color: white;
+}
+
+.instagram { background: #E1306C; }
+.whatsapp { background: #25D366; }
+.email { background: #555; }
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.title {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.text {
+  font-size: 13px;
+  color: #666;
+}
+
+/* DEPOIMENTOS */
+.testimonials {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.testimonial {
+  min-width: 220px;
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.stars {
+  color: #f5b301;
+  margin-bottom: 5px;
+}
+
+/* ASSINATURA */
+.assinatura {
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  margin: 30px 0 15px;
+}
+
+.assinatura a {
+  color: #6c8cff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+body {
+  background: linear-gradient(rgba(255, 255, 255, 0.76), rgba(255, 255, 255, 0.76)),
+              url('fundo-textura.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-overlay">
+        <h1>Dra. Andreza Turco</h1>
+    <p>Psicóloga e Psicanalista • CRP 05/81602</p>
+  </div>
+</div>
+
+<div class="container">
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSex3CYmJgNAtBrhW-hTwE7_WxLxExampA_hwcpkLx-pfO3jDQ/viewform" class="btn btn-primary">
+Cadastro para Atendimento
+</a>
+
+<div class="social">
+  <a href="https://www.instagram.com/psi.andrezaturco/" class="instagram">Instagram</a>
+  <a href="https://api.whatsapp.com/send?phone=5521966379669" class="whatsapp">WhatsApp</a>
+  <a href="mailto:email@email.com" class="email">Email</a>
+</div>
+
+<div class="card">
+  <div class="title">ℹ️ Informações importantes</div>
+  
+  <div class="text">
+    ✔️ Atendimento presencial depende da sua localidade dentro do Rio de Janeiro.  
+    Mande uma mensagem para conversarmos.
+    <br><br>
+    
+    ✔️ Atendimento on-line para todos (crianças, adolescentes e adultos)
+  </div>
+</div>
+
+<div class="card">
+  <div class="title">💬 Avaliações</div>
+
+  <div class="testimonials">
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>Profissional incrível, me ajudou muito no meu processo.</p>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>Atendimento acolhedor e muito humano.</p>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>Me senti muito confortável desde a primeira sessão.</p>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+<div class="assinatura">
+  © 2026 Psicologia | Desenvolvido por 
+  <a href="https://instagram.com/thepixeloo" target="_blank">@thepixeloo</a>
+</div>
+
+</body>
+</html>
